@@ -46,7 +46,7 @@ class CNN(nn.Module):
 def train():
     
     # Load dataset and get splits
-    dataset = load_dataset("ylecun/mnist", token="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")
+    dataset = load_dataset("ylecun/mnist", token="...")
     train = dataset["train"]
     test = dataset["test"]
 

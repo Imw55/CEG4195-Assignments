@@ -27,7 +27,7 @@ class Regressor(nn.Module):
         return self.f3(x)
 
 # Load Dataset and convert to pandas
-dataset = load_dataset("codesignal/wine-quality",split="red", token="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") 
+dataset = load_dataset("codesignal/wine-quality",split="red", token="...") 
 df = dataset.to_pandas()
 
 # Drop output feature from training split and get as separate array

@@ -8,11 +8,11 @@ from sklearn.linear_model import LogisticRegression
 from sklearn.feature_extraction.text import TfidfVectorizer
 
 # Load training dataset
-ds_train = load_dataset("stanfordnlp/imdb", split="train", token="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")
+ds_train = load_dataset("stanfordnlp/imdb", split="train", token="...")
 df_train = ds_train.to_pandas()
 
 # Load test dataset
-ds_test = load_dataset("stanfordnlp/imdb", split="test", token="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")
+ds_test = load_dataset("stanfordnlp/imdb", split="test", token="...")
 df_test = ds_test.to_pandas()
 
 # From EDA, no missing value preprocessing required
