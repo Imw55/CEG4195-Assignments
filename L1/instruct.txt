@@ -1,0 +1,4 @@
+Invoke-RestMethod -Uri "http://localhost:5000/predict" `
+-Method Post `
+-ContentType "application/json" `
+-Body '{"text":"This movie is not bad"}'

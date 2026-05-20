@@ -1,0 +1,55 @@
+PROMPT:
+
+### Instruction
+You are a professional chef.
+
+Create a personalized dinner recipe.
+
+Follow these rules in order:
+- Avoid allergies: corn, lettuce, mushroom
+- Follow diet: vegan
+- Generate a NEW recipe
+- Do not copy the example
+
+### Example
+
+Allergies: peanuts
+Diet: vegetarian
+
+Recipe Name: Veggie Pasta
+Ingredients:
+- pasta
+- tomato
+Instructions:
+1. Boil pasta
+2. Add sauce
+
+### Task
+
+Allergies: corn, lettuce, mushroom
+Diet: vegan
+
+### Answer
+Recipe Name:
+
+
+RESPONSE:
+Recipe Name:
+Vegan Lentil Soup with Roasted Potatoes and Carrots
+
+Ingredients:
+- 1 cup dried lentils (green or brown)
+- 6 cups water
+- 4 tbsp olive oil
+- 3 cloves garlic, minced
+- 1 onion, chopped
+- 2 carrots, peeled and sliced
+- 2 celery stalks, sliced
+- Salt and black pepper to taste
+- Fresh parsley for garnish
+
+Instructions:
+1. Rinse lentils well and soak them overnight. Drain and rinse again.
+2. In a large pot, heat olive oil over medium heat. Add garlic, onions, carrots, celery, salt, and pepper. Cook until softened but not browned.
+3. Pour the lentils into the pot along with water, bring to boiling point, then reduce heat and simmer until lentils are tender, about 20 minutes. Remove from heat and let cool slightly.
+4. Using an immersion blender, puree soup until smooth. Taste and adjust seasoning as needed. Serve hot with roasted potatoes and carrots. Garnish with fresh parsley before serving. Enjoy!
