@@ -1,0 +1,12 @@
+Legend
+- A2: EDA analysis of https://huggingface.co/datasets/stanfordnlp/imdb dataset
+- A3: Logistic regression model using https://huggingface.co/datasets/stanfordnlp/imdb dataset
+- A4: K-Means clustering of https://huggingface.co/datasets/fancyzhx/ag_news dataset
+- A5: Custom DNN classifier for https://huggingface.co/datasets/codesignal/wine-quality dataset
+- A6: Custom CNN classifier for https://huggingface.co/datasets/ylecun/mnist dataset
+- A7: Semi-supervised CNN classifier for https://huggingface.co/datasets/ylecun/mnist dataset
+- A8: LTSM regressor for AAPL stock
+- A9: Automated prompt for TinyLlama1.1b dinner recipe
+- A10: AutoML pipeline for Iris dataset
+- L1: Dockerized deployment of BERT pretrained model
+- L2: CI/CD For custom house-segmentation model
